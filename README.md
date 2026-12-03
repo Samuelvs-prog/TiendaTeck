@@ -1,6 +1,6 @@
 # TiendaTech
 
-Aplicación web de tienda en línea desarrollada para el curso [NOMBRE DEL CURSO].
+Aplicaciónes web
 
 ## Tecnologías
 - Java con Spring Boot
@@ -15,8 +15,7 @@ Aplicación web de tienda en línea desarrollada para el curso [NOMBRE DEL CURSO
 - Cambio de idioma desde el menú
 
 ## Reflexión personal
-[ESCRIBE AQUÍ 3 O 4 LÍNEAS CON TUS PALABRAS: qué aprendiste, qué fue lo más difícil,
-por ejemplo pasar de usuarios en memoria a rutas dinámicas desde la base de datos.]
+Fue un curso increíble en donde aprendí muchísimo sobre el desarrollo de paginas junto a muchos trucos que no conocía 
 
 ## Autor
-[TU NOMBRE] - GitHub: Samuelvs-prog
+Samuel Velasquez - GitHub: Samuelvs-prog
